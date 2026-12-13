@@ -1,20 +1,95 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Anil DevOps Project</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anil | DevOps Engineer</title>
     <style>
-        body {
-            font-family: Arial;
-            text-align: center;
-            background: #eef2ff;
-            padding: 80px;
+        * {
+            box-sizing: border-box;
         }
-        h1 { color: #155eef; }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #101828, #155eef);
+            color: white;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .card {
+            width: 100%;
+            max-width: 600px;
+            padding: 40px 25px;
+            text-align: center;
+            background: rgba(255,255,255,0.12);
+            border-radius: 20px;
+            box-shadow: 0 10px 35px rgba(0,0,0,0.25);
+        }
+
+        h1 {
+            font-size: clamp(28px, 7vw, 42px);
+            margin-bottom: 12px;
+        }
+
+        h2 {
+            font-size: 21px;
+            color: #dbeafe;
+        }
+
+        p {
+            line-height: 1.7;
+            font-size: 16px;
+        }
+
+        .skills {
+            margin-top: 25px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .skills span {
+            background: white;
+            color: #155eef;
+            padding: 10px 14px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        footer {
+            margin-top: 30px;
+            font-size: 13px;
+            color: #dbeafe;
+        }
     </style>
 </head>
 <body>
-    <h1>Welcome to Anil Web Page!</h1>
-    <h2>My DevOps CI/CD Project</h2>
-    <p>Deployed using GitHub, Jenkins, Docker and Kubernetes.</p>
+    <main class="card">
+        <h1>Welcome to Anil's Website!</h1>
+        <h2>Aspiring DevOps Engineer</h2>
+        <p>
+            This application is deployed using a CI/CD pipeline
+            built with GitHub, Jenkins, Docker and Kubernetes.
+        </p>
+
+        <div class="skills">
+            <span>AWS</span>
+            <span>Docker</span>
+            <span>Kubernetes</span>
+            <span>Jenkins</span>
+            <span>Terraform</span>
+        </div>
+
+        <footer>
+            Built and deployed with DevOps automation.
+        </footer>
+    </main>
 </body>
 </html>
